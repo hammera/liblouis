@@ -345,6 +345,8 @@ nofor correct "AVICCSÍ" "AVICSCSÍ"  For example KAVICSCSÍK word
 nofor correct "akáccsop" *	Rof example akáccsoport word
 nofor correct "Akáccsop" *	For example Akáccsoport word
 nofor correct "AKÁCCSOP" *	For example AKÁCCSOPORT word
+nofor correct "ullanccsop" "ullancscsop"	For example kullancscsoport word
+nofor correct "ULLANCCSOP" "ULLANCSCSOP"	For example KULLANCSCSOPORT word
 
 #ggy, gygy backtranslation rule corrections
 nofor correct "szalaggyak" *
@@ -4269,6 +4271,10 @@ nofor correct "lkatrésszér" "lkatrészszér"	For example alkatrészszériának
 nofor correct "LKATRÉSSZÉR" "LKATRÉSZSZÉR"	For example ALKATRÉSZSZÉRIÁNAK word
 nofor correct "rgazmussz" *
 nofor correct "RGAZMUSSZ" *
+nofor correct "lasszikussz" *	For example klasszikusszínház-fesztivál word
+nofor correct "LASSZIKUSSZ" *	For example KLASSZIKUSSZÍNHÁZ-FESZTIVÁL word
+nofor correct "alubusszolg" "alubuszszolg"	For example falubuszszolgálat word
+nofor correct "ALUBUSSZOLG" "ALUBUSZSZOLG"	For example FALUBUSZSZOLGÁLAT word
 
 #zszs backtranslated word corrections
 nofor correct "törzszsel" "törzzsel"

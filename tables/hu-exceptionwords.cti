@@ -271,6 +271,7 @@ always lánccsa 123-4-1345-14-146-1	For example lánccsalád word
 always falécso 124-1-123-16-14-234-135	For example falécsor word
 always habarcszá 125-1-12-1-1235-146-126-4	For example habarcszápor word
 always bohócsk 12-135-125-246-146-13	For example bohócska word is not an exception
+always lécsej 123-16-14-234-15-245	For example lécsejtek word
 
 #gy, ggy related exceptions
 #This exception section containing word parts and full words with need marking ggy letter pairs with single g and gy braille dot combination
@@ -859,6 +860,7 @@ always tokennyi 2345-135-13-15-1345-1246-24 For example tokennyi, tokennyilvánt
 always szerecsennya 156-15-1235-15-146-15-1345-1246-1	For example szerecsennyaldosás word
 always kombájnnyo 13-135-134-12-4-245-1345-1246-135	For example kombájnnyom word
 always titánny 2345-24-2345-4-1345-1246	For example titánnyereg, titánnyomtatás word
+always gerebennya 1245-15-1235-15-12-15-1345-1246-1	For example gerebennyalás word
 
 #ly related exceptions
 #This exception parts need marking ly letters with two single l and y letter combination
@@ -2972,6 +2974,14 @@ always szaglásszék 156-1-1245-123-4-156-156-16-13	For example szaglásszék, k
 begword ízsú 34-126-234-346	For example ízsúly, ízsúllyal word
 always vergődéssz 1236-15-1235-1245-12456-145-16-234-156	For example vergődésszégyen word
 always génnyer 1245-16-1345-1246-15-1235	For example génnyereség word
+always lopakodássz 123-135-1234-1-13-135-145-4-234-156	For example lopakodásszint word
+always politológussz 1234-135-123-24-2345-135-123-246-1245-136-234-156	For example politológusszakma word
+always tájolászá 2345-4-245-135-123-4-234-126-4	For example tájolászár word
+always mélyedéssz 134-16-456-15-145-16-234-156	For example mélyedésszerű word
+always táborozássz 2345-4-12-135-1235-135-126-4-234-156	For example táborozásszünet word
+always admiralitássz 1-145-134-24-1235-1-123-24-2345-4-234-156	For example admiralitássziget word
+always despotizmussz 145-15-234-1234-135-2345-24-126-134-136-234-156	For example despotizmusszag, despotizmusszerű words
+always manusszi 134-1-1345-136-234-156-24	For example manussziget word
 
 #ty, tty related exceptions
 #This exception part containing english words with need presenting original english braille rules
