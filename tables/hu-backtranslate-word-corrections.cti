@@ -345,6 +345,10 @@ nofor correct "AVICCSÍ" "AVICSCSÍ"  For example KAVICSCSÍK word
 nofor correct "akáccsop" *	Rof example akáccsoport word
 nofor correct "Akáccsop" *	For example Akáccsoport word
 nofor correct "AKÁCCSOP" *	For example AKÁCCSOPORT word
+nofor correct "ullanccsop" "ullancscsop"	For example kullancscsoport word
+nofor correct "ULLANCCSOP" "ULLANCSCSOP"	For example KULLANCSCSOPORT word
+nofor correct "örccsip" *	For example pörccsipszek word
+nofor correct "ÖRCCSIP" *	For example PÖRCCSIPSZEK word
 
 #ggy, gygy backtranslation rule corrections
 nofor correct "szalaggyak" *
@@ -4269,6 +4273,18 @@ nofor correct "lkatrésszér" "lkatrészszér"	For example alkatrészszériának
 nofor correct "LKATRÉSSZÉR" "LKATRÉSZSZÉR"	For example ALKATRÉSZSZÉRIÁNAK word
 nofor correct "rgazmussz" *
 nofor correct "RGAZMUSSZ" *
+nofor correct "lasszikussz" *	For example klasszikusszínház-fesztivál word
+nofor correct "LASSZIKUSSZ" *	For example KLASSZIKUSSZÍNHÁZ-FESZTIVÁL word
+nofor correct "alubusszolg" "alubuszszolg"	For example falubuszszolgálat word
+nofor correct "ALUBUSSZOLG" "ALUBUSZSZOLG"	For example FALUBUSZSZOLGÁLAT word
+nofor correct "hidásszak" "hidászszak"	For example hidászszakasz word
+nofor correct "Hidásszak" "Hidászszak"	For example Hidászszakasz word
+nofor correct "HIDÁSSZAK" "HIDÁSZSZAK"	For example HIDÁSZSZAKASZ word
+nofor correct "busszü" "buszszü"	For example buszszünet word
+nofor correct "Busszü" "Buszszü"	For example Buszszünet word
+nofor correct "BUSSZÜ" "BUSZSZÜ"	For example BUSZSZÜNET word
+nofor correct "ehezedéssz" *	For example ránehezedésszerű word
+nofor correct "EHEZEDÉSSZ" *	For example RÁNEHEZEDÉSSZERŰ word
 
 #zszs backtranslated word corrections
 nofor correct "törzszsel" "törzzsel"
