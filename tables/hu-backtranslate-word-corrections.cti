@@ -4269,6 +4269,8 @@ nofor correct "lkatrésszér" "lkatrészszér"	For example alkatrészszériának
 nofor correct "LKATRÉSSZÉR" "LKATRÉSZSZÉR"	For example ALKATRÉSZSZÉRIÁNAK word
 nofor correct "rgazmussz" *
 nofor correct "RGAZMUSSZ" *
+nofor correct "lasszikussz" *	For example klasszikusszínház-fesztivál word
+nofor correct "LASSZIKUSSZ" *	For example KLASSZIKUSSZÍNHÁZ-FESZTIVÁL word
 
 #zszs backtranslated word corrections
 nofor correct "törzszsel" "törzzsel"
